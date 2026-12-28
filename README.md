@@ -10,6 +10,7 @@ I file delle pagine sono generati dallo script di build di Easy Ware a partire d
 - `sitemap.xml` e `robots.txt` nella cartella principale
 - dati strutturati: AutoDealer/LocalBusiness con reparti (Cecom Rent, Officina, Ricambi), WebSite, WebPage, BreadcrumbList, FAQPage (home), Service (noleggio, officina)
 - `vercel.json`: URL puliti con barra finale, cache delle immagini
+- immagini con nomi descrittivi (es. `trattori-deutz-fahr-sede-cecom-teramo.webp`) e testi alternativi
 
 ## Vedere il sito in locale
 
