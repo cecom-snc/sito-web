@@ -2,7 +2,14 @@
 
 Sito vetrina di **Cecom S.N.C. di D'Agostino Lucio & C.** (Sant'Atto, Teramo): vendita trattori e macchine movimento terra, noleggio Cecom Rent, officina, ricambi e l'e-commerce AgerCom.
 
-Sito statico in un solo file (`index.html`) con le immagini e i video nella cartella `img/`. Le pagine (Home, Azienda, Vendita, Cecom Rent, Officina, Ricambi, AgerCom, Contatti) sono sezioni dello stesso file, aperte con gli indirizzi `#azienda`, `#vendita` e così via.
+Sito statico: ogni pagina ha il suo indirizzo e il suo file (`/index.html`, `/azienda/`, `/vendita/`, `/noleggio/`, `/officina/`, `/ricambi/`, `/agercom/`, `/contatti/`), con titolo, descrizione, canonical, Open Graph e dati strutturati Schema.org propri. Immagini e video sono nella cartella `img/`.
+
+I file delle pagine sono generati dallo script di build di Easy Ware a partire da un unico sorgente: per modificare il sito conviene chiedere la modifica sul sorgente e rigenerare, non correggere a mano le singole pagine.
+
+## SEO
+- `sitemap.xml` e `robots.txt` nella cartella principale
+- dati strutturati: AutoDealer/LocalBusiness con reparti (Cecom Rent, Officina, Ricambi), WebSite, WebPage, BreadcrumbList, FAQPage (home), Service (noleggio, officina)
+- `vercel.json`: URL puliti con barra finale, cache delle immagini
 
 ## Vedere il sito in locale
 
